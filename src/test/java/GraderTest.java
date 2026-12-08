@@ -34,7 +34,6 @@ class GraderTest {
         assertEquals("Number grade cannot be over one hundred", exception.getMessage());
     }
 
-    //test
     @Test
     void testDetermineLetterGrade_BoundaryConditions() {
         assertEquals('F', grader.determineLetterGrade(0), "Grade should be 'F' for 0");
